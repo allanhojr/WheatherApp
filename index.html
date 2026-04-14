@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Weather App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Weather App</h1>
+      <p>Enter a city to see the current weather and a 3-day forecast.</p>
+    </header>
+
+    <section class="search-panel">
+      <label for="cityInput">City</label>
+      <div class="search-row">
+        <input id="cityInput" type="text" placeholder="e.g. Tokyo, London" spellcheck="false" />
+        <button id="searchButton">Search</button>
+      </div>
+      <div id="message" class="message"></div>
+    </section>
+
+    <section id="weatherCard" class="weather-card hidden">
+      <div class="location-row">
+        <div>
+          <h2 id="locationName"></h2>
+          <p id="locationCoords"></p>
+        </div>
+        <div class="temperature" id="currentTemp"></div>
+      </div>
+      <p id="weatherDescription"></p>
+      <div class="forecast" id="forecastContainer"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
